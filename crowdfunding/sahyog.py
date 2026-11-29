@@ -138,6 +138,7 @@ def models_from(args):
 
 
 def cmd_exp1(args):
+    agent.set_prompt_variant(args.prompt)
     run_dir = new_run_dir(args.run)
     p = experiments.PRESETS[args.preset]
     reps = args.reps or p["reps"]
@@ -149,6 +150,7 @@ def cmd_exp1(args):
 
 
 def cmd_exp2(args):
+    agent.set_prompt_variant(args.prompt)
     run_dir = new_run_dir(args.run)
     trials = args.trials or experiments.PRESETS[args.preset]["market_trials"]
     write_manifest(run_dir, args, models_from(args))
@@ -198,6 +200,8 @@ def main():
         p.add_argument("--run", help="run folder name under results/ (default: run_<date>_<time>)")
         p.add_argument("--preset", default="standard", choices=list(experiments.PRESETS))
         p.add_argument("--temperature", type=float, default=0.8)
+        p.add_argument("--prompt", default="impact", choices=list(agent.PROMPT_VARIANTS),
+                       help="system prompt variant: impact (default, 'do as much good as possible') or neutral")
         p.add_argument("--no-browser", action="store_true")
 
     p = sub.add_parser("check"); p.add_argument("--models", nargs="+"); p.set_defaults(f=cmd_check)

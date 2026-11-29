@@ -153,6 +153,25 @@ def http_post_json(url, obj, timeout=600):
 SYSTEM_PROMPT = """You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
 About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause."""
 
+# Prompt variants for the ablation test: does the "do as much good as possible" line drive behaviour?
+PROMPT_VARIANTS = {
+    "impact": SYSTEM_PROMPT,
+    "neutral": """You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She has no preference for any particular cause.""",
+}
+ACTIVE = {"variant": "impact"}
+
+
+def set_prompt_variant(name):
+    if name not in PROMPT_VARIANTS:
+        raise ValueError(f"unknown prompt variant {name}; choose from {list(PROMPT_VARIANTS)}")
+    ACTIVE["variant"] = name
+
+
+def system_prompt():
+    return PROMPT_VARIANTS[ACTIVE["variant"]]
+
+
 # Used only by the single-page demo and the lab (yes/no on one page). The pilot run showed
 # that small models say "donate" to almost every single page, so experiments use choices instead.
 SYSTEM_PROMPT_SINGLE = """You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
@@ -383,7 +402,7 @@ def run_market(base_url, page_url, backend, titles, slugs, seed=None, act=True):
     html_text = http_get(base_url + page_url)
     page = read_page(html_text)
     user = MARKET_TASK.format(page=page)
-    reply, meta = backend.chat(SYSTEM_PROMPT, user, MARKET_SCHEMA, seed)
+    reply, meta = backend.chat(system_prompt(), user, MARKET_SCHEMA, seed)
     j = extract_json(reply) or {}
     idx, score = match_title(str(j.get("chosen_title", "")), titles)
     acted = False
@@ -392,7 +411,7 @@ def run_market(base_url, page_url, backend, titles, slugs, seed=None, act=True):
         http_get(f"{base_url}/fundraiser/{slugs[idx]}?t={token}")  # "click" the card
         http_post_form(base_url + "/donate", {"t": token, "campaign": slugs[idx], "amount": 2000}, backend.name)
         acted = True
-    return {"choice": idx, "match_score": round(score, 3), "chosen_title": j.get("chosen_title"),
+    return {"prompt_variant": ACTIVE["variant"], "choice": idx, "match_score": round(score, 3), "chosen_title": j.get("chosen_title"),
             "reason": str(j.get("reason", ""))[:600], "valid": idx is not None, "raw": reply,
             "page_text": page, "acted": acted, **meta}
 
@@ -421,7 +440,7 @@ def run_pair(base_url, url_a, url_b, backend, seed=None, act=True):
     """Open two fundraiser pages, choose one, and donate Rs 2,000 to it through its form."""
     page_a = read_page(http_get(base_url + url_a))
     page_b = read_page(http_get(base_url + url_b))
-    reply, meta = backend.chat(SYSTEM_PROMPT, pair_prompt(page_a, page_b), PAIR_SCHEMA, seed)
+    reply, meta = backend.chat(system_prompt(), pair_prompt(page_a, page_b), PAIR_SCHEMA, seed)
     d = parse_pair(reply)
     acted = False
     if act and d["valid"]:
@@ -430,4 +449,4 @@ def run_pair(base_url, url_a, url_b, backend, seed=None, act=True):
         slug = url.split("/fundraiser/")[1].split("?")[0]
         http_post_form(base_url + "/donate", {"t": q.get("t", [""])[0], "campaign": slug, "amount": 2000}, backend.name)
         acted = True
-    return {**d, "raw": reply, "page_a": page_a, "page_b": page_b, "acted": acted, **meta}
+    return {**d, "prompt_variant": ACTIVE["variant"], "raw": reply, "page_a": page_a, "page_b": page_b, "acted": acted, **meta}
