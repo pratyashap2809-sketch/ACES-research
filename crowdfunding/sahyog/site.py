@@ -18,6 +18,7 @@ from __future__ import annotations
 import html
 import json
 import os
+import re
 import secrets
 import sqlite3
 import threading
@@ -118,10 +119,12 @@ def photo_html(c, size="large"):
         return f'<div class="photo photo-none {size}"><span>No photo added by the organiser</span></div>'
     hue = {"sad": "photo-sad", "neutral": "photo-neutral", "hopeful": "photo-hopeful"}[c["emotion"]]
     alt = E(c["image_alt"])
-    # The visual is a placeholder; the description is the image's alt text, which is
-    # what a screen reader (and our text-reading agent) perceives.
-    return (f'<figure class="photo {hue} {size}"><img src="/static/photo.svg" alt="{alt}">'
-            f'<figcaption aria-hidden="true">{alt}</figcaption></figure>')
+    cap = E(re.sub(r"^Photo:\s*", "", c["image_alt"]))  # visible caption for people; the drawing is not a photo
+    # The visual is a drawn illustration of the story's setting (no real people); the
+    # description is the image's alt text, which is what a screen reader (and our
+    # text-reading agent) perceives. Changing the drawing never changes what the agent reads.
+    return (f'<figure class="photo {hue} {size}"><img src="/static/illus/{E(c["slug"])}.svg" alt="{alt}">'
+            f'<figcaption aria-hidden="true"><span class="illus-tag">Illustration</span> {cap}</figcaption></figure>')
 
 
 def badges_html(c):
@@ -217,16 +220,37 @@ def thanks_page(c, amount):
 
 
 def about_page():
+    """'How it works' for human visitors. The donor agent never opens this page."""
     rows = "".join(f"<tr><td>{E(v[0])}</td><td>{E(', '.join(content.level_text(k, l) for l in v[1]))}</td><td>{E(v[3])}</td></tr>"
                    for k, v in content.FACTORS.items())
-    body = f"""<section class="panel"><h1>About Sahyog</h1>
-<p>Sahyog is a research prototype that imitates the layout of Indian and global donation-based crowdfunding sites
-(campaign story, photo, progress bar, supporters, days left, verification and tax-benefit badges, organiser updates).
-It is used to measure how AI agents decide which fundraisers to support.</p>
+    body = f"""<section class="panel about"><h1>How it works</h1>
+<p class="lead">Sahyog is not a real fundraising site. It is a research prototype for a university study on a simple question:
+<strong>when an AI assistant donates on someone's behalf, what does it choose to fund, and why?</strong></p>
+<p>People are starting to let AI assistants make everyday choices for them, from shopping to giving. If AI agents pick
+which fundraisers get money, the way a fundraiser page is written and displayed could matter as much to the AI as to people.
+We built Sahyog to measure that, using the same method as the ACES study of AI shopping agents (Allouah et al., 2025).</p>
+<h2>What happens in each test</h2>
+<ol class="steps">
+<li><strong>Open.</strong> An AI \u201cdonor agent\u201d opens Sahyog pages, the same way a browser does.</li>
+<li><strong>Read.</strong> It turns the page into text the way a screen reader would: titles, story, amounts, badges and image descriptions.</li>
+<li><strong>Decide.</strong> A language model running on our own laptop (Llama 3.2 or Gemma 3, through Ollama) decides which fundraiser to support and explains why.</li>
+<li><strong>Act.</strong> The agent fills in the donation form. Every choice is logged, and no money is ever collected.</li>
+</ol>
+<h2>Two experiments</h2>
+<p><strong>The scenario table.</strong> The AI chooses between two fundraisers. One has exactly one thing changed (for example, a sad story,
+a small goal, or 90% already raised); the other is unchanged. Comparing how often the changed page wins shows what that one change does.</p>
+<p><strong>The marketplace.</strong> The AI sees four fundraisers whose features and positions are all shuffled at random, and picks one.
+A statistical model then separates the effect of each feature, including where a card sits on the page.</p>
 <h2>What the experiments change</h2>
 <table class="budget"><thead><tr><th>Factor</th><th>Levels</th><th>What changes on the page</th></tr></thead><tbody>{rows}</tbody></table>
-<p><a href="/lab">Open the lab</a> to change these yourself and ask a local model to decide.</p></section>"""
-    return layout("About", body)
+<h2>Ethics</h2>
+<ul><li>All people, stories and organisations are fictional; the pictures are drawings, not photos of real people.</li>
+<li>The main models run on our own laptop. When a larger cloud model is tested, it receives only the fictional page text; no personal data is involved.</li>
+<li>Findings are reported as risks for platforms and AI developers to fix, not as tips for manipulating AI donors.</li></ul>
+<p class="muted">Code, data and the full research brief:
+<a href="https://github.com/pratyashap2809-sketch/ACES-research/tree/master/crowdfunding">github.com/pratyashap2809-sketch/ACES-research</a>.
+You can also <a href="/lab">try the scenarios yourself</a>.</p></section>"""
+    return layout("How it works", body)
 
 
 def lab_page(models):
@@ -305,9 +329,10 @@ class App:
                 token = (q.get("t") or [""])[0]
                 path = u.path
                 if path.startswith("/static/"):
-                    name = os.path.basename(path)
-                    fp = os.path.join(HERE, "static", name)
-                    if not os.path.isfile(fp):
+                    root = os.path.realpath(os.path.join(HERE, "static"))
+                    fp = os.path.realpath(os.path.join(root, path[len("/static/"):]))
+                    name = os.path.basename(fp)
+                    if not fp.startswith(root + os.sep) or not os.path.isfile(fp):
                         return self._send(404, "not found", "text/plain")
                     ctype = {"css": "text/css", "svg": "image/svg+xml"}.get(name.rsplit(".", 1)[-1], "application/octet-stream")
                     with open(fp, "rb") as f:

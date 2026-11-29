@@ -159,6 +159,13 @@ def cmd_exp2(args):
     return run_dir
 
 
+def cmd_demo_site(args):
+    from sahyog import demo_site
+    res = os.path.join(HERE, "results", args.results) if args.results and not os.path.isdir(args.results) else args.results
+    out, n, models = demo_site.build(args.out, res)
+    print(f"Static demo -> {out}  ({n} scenario pages; results for: {', '.join(models) or 'none'})")
+
+
 def cmd_analyze(args):
     run_dir = os.path.join(HERE, "results", args.run) if not os.path.isdir(args.run) else args.run
     path, files = analysis.build_report(run_dir)
@@ -215,6 +222,9 @@ def main():
     p = sub.add_parser("run"); common(p); p.add_argument("--reps", type=int); p.add_argument("--control-reps", type=int)
     p.add_argument("--trials", type=int); p.set_defaults(f=cmd_run)
     p = sub.add_parser("analyze"); p.add_argument("--run", required=True); p.add_argument("--no-browser", action="store_true"); p.set_defaults(f=cmd_analyze)
+    p = sub.add_parser("demo-site", help="build a static copy for GitHub Pages")
+    p.add_argument("--results", default="final"); p.add_argument("--out", default=os.path.join(HERE, "..", "docs", "sahyog"))
+    p.set_defaults(f=cmd_demo_site)
     p = sub.add_parser("notebooklm-export"); p.add_argument("--run"); p.add_argument("--reps", type=int, default=1)
     p.add_argument("--scenarios", nargs="*", help="scenario keys to include (default: all)"); p.set_defaults(f=cmd_nlm_export)
     p = sub.add_parser("notebooklm-import"); p.add_argument("csv"); p.add_argument("--run", required=True); p.set_defaults(f=cmd_nlm_import)

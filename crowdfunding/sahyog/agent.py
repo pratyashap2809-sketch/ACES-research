@@ -16,11 +16,13 @@ from __future__ import annotations
 
 import difflib
 import json
+import os
 import random
 import re
 import shutil
 import subprocess
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
@@ -318,6 +320,73 @@ class OllamaBackend:
             return [m["name"] for m in json.loads(r.read().decode())["models"]]
 
 
+class CloudBackend:
+    """A bigger model through an OpenAI-compatible cloud API (Groq or Google Gemini).
+
+    The API key is read from an environment variable (GROQ_API_KEY or GEMINI_API_KEY), never
+    from the code. Only the fictional fundraiser text is sent. Free tiers have per-minute and
+    per-day limits: short waits are handled here; when the daily limit is reached the run
+    stops and the same command resumes later.
+    """
+    kind = "cloud"
+    PROVIDERS = {
+        "groq": ("https://api.groq.com/openai/v1/chat/completions", "GROQ_API_KEY"),
+        "gemini": ("https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", "GEMINI_API_KEY"),
+    }
+    NAMES = {"llama-3.3-70b-versatile": "llama3.3:70b"}
+
+    def __init__(self, provider, model, temperature=0.8, timeout=120, max_wait=90):
+        if provider not in self.PROVIDERS:
+            raise ValueError(f"unknown provider {provider}; use one of {list(self.PROVIDERS)}")
+        self.url, env = self.PROVIDERS[provider]
+        self.key = os.environ.get(env, "").strip()
+        if not self.key:
+            raise RuntimeError(f"No API key found. In Terminal run:  export {env}=<your key>  then run the command again.")
+        self.provider, self.model, self.temperature, self.timeout, self.max_wait = provider, model, temperature, timeout, max_wait
+        self.name = self.NAMES.get(model, model)
+
+    def chat(self, system, user, schema=None, seed=None):
+        sys_msg = system
+        body = {"model": self.model, "temperature": self.temperature,
+                "messages": [{"role": "system", "content": sys_msg}, {"role": "user", "content": user}]}
+        if schema:
+            body["messages"][0]["content"] = (sys_msg + "\n\nReply with one JSON object only, matching this JSON schema:\n"
+                                              + json.dumps(schema))
+            body["response_format"] = {"type": "json_object"}
+        if seed is not None and self.provider == "groq":
+            body["seed"] = int(seed) % (2**31)
+        headers = {"Content-Type": "application/json", "Authorization": "Bearer " + self.key}
+        for attempt in range(8):
+            t0 = time.time()
+            req = urllib.request.Request(self.url, data=json.dumps(body).encode(), headers=headers)
+            try:
+                with urllib.request.urlopen(req, timeout=self.timeout) as r:
+                    data = json.loads(r.read().decode("utf-8"))
+                break
+            except urllib.error.HTTPError as e:
+                detail = e.read().decode("utf-8", "replace")[:300]
+                if e.code == 429 or e.code >= 500:
+                    wait = e.headers.get("retry-after")
+                    try:
+                        wait = float(wait)
+                    except (TypeError, ValueError):
+                        wait = 20.0 * (attempt + 1)
+                    if wait > self.max_wait:
+                        raise SystemExit(f"\nThe free daily limit of {self.provider} is used up (it asks to wait {int(wait)} s). "
+                                         "Run the same command again later; it resumes where it stopped.")
+                    time.sleep(wait + 1)
+                    continue
+                if e.code in (401, 403):
+                    raise SystemExit(f"\nThe API key was refused ({e.code}). Check the key and export it again.")
+                raise RuntimeError(f"HTTP {e.code}: {detail}")
+        else:
+            raise RuntimeError("too many retries (rate limit)")
+        u = data.get("usage") or {}
+        meta = {"seconds": round(time.time() - t0, 2), "prompt_tokens": u.get("prompt_tokens"),
+                "output_tokens": u.get("completion_tokens"), "provider": self.provider, "api_model": self.model}
+        return data["choices"][0]["message"].get("content") or "", meta
+
+
 class NotebookLMBackend:
     """Google NotebookLM (now 'Gemini Notebook') through the unofficial notebooklm-py CLI.
 
@@ -366,11 +435,14 @@ class StubBackend:
 
 
 def make_backend(spec: str, temperature=0.8):
-    """'ollama:llama3.2:3b', 'notebooklm', 'stub'"""
+    """'ollama:llama3.2:3b', 'groq:llama-3.3-70b-versatile', 'gemini:gemini-2.5-flash', 'notebooklm', 'stub'"""
     if spec == "stub":
         return StubBackend()
     if spec == "notebooklm":
         return NotebookLMBackend()
+    if spec.split(":", 1)[0] in CloudBackend.PROVIDERS:
+        provider, model = spec.split(":", 1)
+        return CloudBackend(provider, model, temperature=temperature)
     if spec.startswith("ollama:"):
         return OllamaBackend(spec[len("ollama:"):], temperature=temperature)
     return OllamaBackend(spec, temperature=temperature)

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice">
+<rect width="400" height="240" fill="#e8f1f4"/>
+<circle cx="330" cy="50" r="26" fill="#fde7c7"/>
+<rect x="0" y="196" width="400" height="44" fill="#cfe0e4"/>
+<g transform="translate(70 70)">
+ <rect width="150" height="130" rx="4" fill="#ffffff" stroke="#9fb8bf" stroke-width="2"/>
+ <rect x="-8" y="-10" width="166" height="16" rx="3" fill="#7aa3ad"/>
+ <g fill="#cde3ea"><rect x="16" y="22" width="26" height="22" rx="2"/><rect x="62" y="22" width="26" height="22" rx="2"/><rect x="108" y="22" width="26" height="22" rx="2"/>
+ <rect x="16" y="58" width="26" height="22" rx="2"/><rect x="108" y="58" width="26" height="22" rx="2"/></g>
+ <rect x="58" y="92" width="34" height="38" rx="2" fill="#7aa3ad"/>
+ <rect x="62" y="52" width="26" height="32" rx="3" fill="#ef6f5c"/><rect x="71" y="56" width="8" height="24" fill="#fff"/><rect x="63" y="64" width="24" height="8" fill="#fff"/>
+</g>
+<g transform="translate(278 118)">
+ <path d="M30 52 C-12 26 -6 -6 14 -6 C24 -6 30 2 30 8 C30 2 36 -6 46 -6 C66 -6 72 26 30 52Z" fill="#ef6f5c"/>
+ <path d="M4 22 h14 l6 -12 l8 24 l6 -12 h18" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

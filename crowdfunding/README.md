@@ -65,3 +65,23 @@ NotebookLM was renamed Gemini Notebook in July 2026. It runs in Google's cloud a
 
 1. **Manual:** `notebooklm-export` writes the exact prompts the agent would send. You paste each into a notebook, copy each reply into the CSV, and run `notebooklm-import`.
 2. **Automated (experimental):** install the unofficial `notebooklm-py` CLI (`uv tool install notebooklm-py`, then `notebooklm login` and `notebooklm use <id>`), then run with `--models notebooklm`. It relies on undocumented Google APIs and is rate-limited, so keep the run small.
+
+## A bigger model through a free cloud API (optional)
+
+The main models run locally. To test whether the findings hold for a much larger model, the
+agent can also call Llama 3.3 70B on Groq (or Gemini) through their OpenAI-compatible APIs.
+Only the fictional page text is sent. The key is read from an environment variable:
+
+```
+export GROQ_API_KEY=<your key>
+python3 sahyog.py exp2 --models groq:llama-3.3-70b-versatile --run bigger_model --trials 300 --no-browser
+```
+
+Free tiers have daily limits; when one is reached the run stops, and the same command resumes later.
+The marketplace pages are the same, trial by trial, as for the local models.
+
+## Static demo for visitors
+
+`python3 sahyog.py demo-site` writes a read-only copy of the site to `docs/sahyog/`
+(published with GitHub Pages): the home page, every scenario page the agent saw, and the
+scenario table. The experiments themselves always use the live local server.

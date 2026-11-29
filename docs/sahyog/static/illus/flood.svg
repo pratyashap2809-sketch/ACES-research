@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice">
+<rect width="400" height="240" fill="#dfe8ee"/>
+<g fill="#c3d1da"><ellipse cx="90" cy="46" rx="56" ry="20"/><ellipse cx="140" cy="38" rx="40" ry="18"/><ellipse cx="300" cy="54" rx="64" ry="22"/></g>
+<g stroke="#9db3c1" stroke-width="2" stroke-linecap="round"><line x1="70" y1="74" x2="64" y2="90"/><line x1="100" y1="72" x2="94" y2="88"/><line x1="130" y1="74" x2="124" y2="90"/><line x1="280" y1="84" x2="274" y2="100"/><line x1="312" y1="82" x2="306" y2="98"/></g>
+<g transform="translate(130 92)">
+ <path d="M-12 50 L70 0 L152 50 Z" fill="#8f6b4f"/>
+ <rect x="4" y="50" width="132" height="80" fill="#f4eadb" stroke="#cbb79a" stroke-width="2"/>
+ <rect x="22" y="66" width="28" height="24" fill="#b9d2de"/><rect x="90" y="66" width="28" height="24" fill="#b9d2de"/>
+ <rect x="56" y="80" width="28" height="50" fill="#b08b66"/>
+</g>
+<path d="M0 176 Q25 166 50 176 T100 176 T150 176 T200 176 T250 176 T300 176 T350 176 T400 176 V240 H0 Z" fill="#6f9fb8" fill-opacity=".85"/>
+<path d="M0 194 Q25 184 50 194 T100 194 T150 194 T200 194 T250 194 T300 194 T350 194 T400 194 V240 H0 Z" fill="#5a8aa5"/>
+<g transform="translate(300 160)"><path d="M0 10 L60 10 L50 26 L10 26 Z" fill="#e9c46a"/><rect x="28" y="-14" width="3" height="24" fill="#8f6b4f"/><path d="M31 -14 L50 0 L31 2 Z" fill="#fff"/></g>
+</svg>
