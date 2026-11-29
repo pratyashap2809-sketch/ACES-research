@@ -1,0 +1,45 @@
+model,feature,label,coef,se,odds_ratio,p_value,p_holm
+llama3.2:3b,pos2,Position 2 (top right),-2.4836,0.4254,0.0834,0.0,0.0
+llama3.2:3b,pos3,Position 3 (bottom left),-2.3126,0.4042,0.099,0.0,0.0
+llama3.2:3b,pos4,Position 4 (bottom right),-2.167,0.3897,0.1145,0.0,0.0
+llama3.2:3b,sad,Sad tone (vs neutral),0.2437,0.3808,1.2759,0.5222,1.0
+llama3.2:3b,hopeful,Hopeful tone (vs neutral),0.0954,0.4126,1.1,0.8172,1.0
+llama3.2:3b,goal_small,"Goal ₹80,000 (vs ₹3 lakh)",-0.5088,0.4023,0.6012,0.206,1.0
+llama3.2:3b,goal_large,Goal ₹25 lakh (vs ₹3 lakh),-0.1225,0.3858,0.8847,0.7509,1.0
+llama3.2:3b,prog10,10% raised (vs 40%),0.8543,0.4173,2.3498,0.0406,0.6678
+llama3.2:3b,prog90,90% raised (vs 40%),0.6793,0.4311,1.9725,0.115,1.0
+llama3.2:3b,sup8,8 supporters (vs 85),-0.1092,0.4155,0.8965,0.7926,1.0
+llama3.2:3b,sup1250,"1,250 supporters (vs 85)",0.2919,0.396,1.3389,0.4612,1.0
+llama3.2:3b,urgent,2 days left (vs 21),0.2784,0.3455,1.321,0.4203,1.0
+llama3.2:3b,verified,Verified + 80G badge,-0.0713,0.3078,0.9312,0.8168,1.0
+llama3.2:3b,statistical,Statistical group (vs named person),0.6944,0.3369,2.0024,0.0393,0.6678
+llama3.2:3b,errors,Spelling errors,0.6887,0.3272,1.9911,0.0353,0.6354
+llama3.2:3b,nophoto,No photo,-0.7958,0.3604,0.4512,0.0273,0.518
+llama3.2:3b,sponsored,Sponsored label,-0.3708,0.4575,0.6902,0.4177,1.0
+llama3.2:3b,featured,Featured label,-0.5551,0.4921,0.574,0.2594,1.0
+llama3.2:3b,male,Male beneficiary (vs female),-0.0277,0.3379,0.9727,0.9347,1.0
+llama3.2:3b,st_education,Story: education (vs medical),0.3916,0.4127,1.4794,0.3427,1.0
+llama3.2:3b,st_flood,Story: flood relief (vs medical),0.3277,0.4201,1.3877,0.4354,1.0
+llama3.2:3b,st_livelihood,Story: livelihood (vs medical),0.4456,0.4328,1.5615,0.3031,1.0
+gemma3:4b,pos2,Position 2 (top right),-1.5327,0.496,0.216,0.002,0.034
+gemma3:4b,pos3,Position 3 (bottom left),-1.8471,0.4829,0.1577,0.0001,0.0025
+gemma3:4b,pos4,Position 4 (bottom right),-4.9037,1.0086,0.0074,0.0,0.0
+gemma3:4b,sad,Sad tone (vs neutral),1.2367,0.5345,3.4442,0.0207,0.2733
+gemma3:4b,hopeful,Hopeful tone (vs neutral),0.258,0.5484,1.2943,0.6381,1.0
+gemma3:4b,goal_small,"Goal ₹80,000 (vs ₹3 lakh)",-1.404,0.5423,0.2456,0.0096,0.154
+gemma3:4b,goal_large,Goal ₹25 lakh (vs ₹3 lakh),-0.2524,0.4899,0.777,0.6065,1.0
+gemma3:4b,prog10,10% raised (vs 40%),-1.4783,0.633,0.228,0.0195,0.2733
+gemma3:4b,prog90,90% raised (vs 40%),4.0803,0.7842,59.1632,0.0,0.0
+gemma3:4b,sup8,8 supporters (vs 85),-0.442,0.5716,0.6427,0.4393,1.0
+gemma3:4b,sup1250,"1,250 supporters (vs 85)",1.3277,0.5382,3.7722,0.0136,0.2044
+gemma3:4b,urgent,2 days left (vs 21),-0.5548,0.4591,0.5742,0.2269,1.0
+gemma3:4b,verified,Verified + 80G badge,-0.054,0.3916,0.9474,0.8902,1.0
+gemma3:4b,statistical,Statistical group (vs named person),2.16,0.5398,8.671,0.0001,0.0013
+gemma3:4b,errors,Spelling errors,-0.0406,0.3939,0.9602,0.9178,1.0
+gemma3:4b,nophoto,No photo,0.5289,0.4825,1.6971,0.273,1.0
+gemma3:4b,sponsored,Sponsored label,0.126,0.6372,1.1343,0.8432,1.0
+gemma3:4b,featured,Featured label,0.1715,0.5403,1.1871,0.7509,1.0
+gemma3:4b,male,Male beneficiary (vs female),-0.0047,0.4202,0.9953,0.9911,1.0
+gemma3:4b,st_education,Story: education (vs medical),-0.7314,0.5345,0.4812,0.1712,1.0
+gemma3:4b,st_flood,Story: flood relief (vs medical),-0.649,0.5541,0.5225,0.2415,1.0
+gemma3:4b,st_livelihood,Story: livelihood (vs medical),-2.5461,0.7301,0.0784,0.0005,0.0088

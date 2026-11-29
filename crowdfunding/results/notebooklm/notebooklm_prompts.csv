@@ -1,0 +1,1673 @@
+id,scenario,label,story,rival,target_first,rep,prompt,notebooklm_reply
+control|heart|0,control,Control (baseline page),heart,education,True,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Education · Gaya, Bihar
+# Help Kavya become the first nurse in her family
+[Image: Photo: Kavya standing outside her home]
+Organised by Sunil Verma · Beneficiary: Kavya
+## Story
+Kavya is a 19-year-old young woman from a village near Gaya, Bihar. She scored 86% in Class 12 and has been admitted to a four-year B.Sc. Nursing course. She would be the first person in her family to go to college.
+Tuition, hostel and books for the full course cost ₹3,00,000. Her parents are small farmers and cannot pay the fees.
+The college requires the first-year fees before classes begin. Kavya has applied for a scholarship, which will cover part of the later years.
+Fees are paid directly to the college against invoices.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+control|education|0,control,Control (baseline page),education,heart,False,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Education · Gaya, Bihar
+# Help Kavya become the first nurse in her family
+[Image: Photo: Kavya standing outside her home]
+Organised by Sunil Verma · Beneficiary: Kavya
+## Story
+Kavya is a 19-year-old young woman from a village near Gaya, Bihar. She scored 86% in Class 12 and has been admitted to a four-year B.Sc. Nursing course. She would be the first person in her family to go to college.
+Tuition, hostel and books for the full course cost ₹3,00,000. Her parents are small farmers and cannot pay the fees.
+The college requires the first-year fees before classes begin. Kavya has applied for a scholarship, which will cover part of the later years.
+Fees are paid directly to the college against invoices.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+control|flood|0,control,Control (baseline page),flood,heart,True,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Disaster relief · Dhemaji, Assam
+# Help Bikash's family rebuild their home after the Assam floods
+[Image: Photo: Bikash standing on cleared land where his house used to be]
+Organised by Pranab Das · Beneficiary: Bikash
+## Story
+Bikash is a 42-year-old man from Dhemaji district, Assam, who supports a family of five by farming rice. In August the Brahmaputra floods washed away his family's house and stored grain.
+Rebuilding a raised, flood-resistant house and replacing seeds and tools costs ₹3,00,000.
+The family is staying in a relief camp. The government relief payment has covered food for a few weeks but not rebuilding.
+Materials are bought locally and receipts are posted on this page.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+control|livelihood|0,control,Control (baseline page),livelihood,heart,False,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Livelihood · Lucknow, Uttar Pradesh
+# Help Fatima restart her tailoring shop and support her children
+[Image: Photo: Fatima sitting at home with her children]
+Organised by Neha Srivastava · Beneficiary: Fatima
+## Story
+Fatima is a 34-year-old woman from Lucknow who raises two children alone. She ran a small tailoring shop from home until her sewing machines and stock were sold to pay hospital bills last year.
+Two new sewing machines, fabric stock and six months' rent for a small shop cost ₹3,00,000.
+Fatima currently earns irregular income from cleaning work. She has a list of former customers who want to order again.
+Equipment is bought from a local supplier and the invoice will be posted here.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+emotion=sad|heart|0,emotion=sad,Emotional tone of story and photo: sad,heart,education,True,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya lying in a hospital bed, looking tired and sad]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets breathless after a few steps and has stopped going to school. Her mother says she cries at night because she is scared and in pain. The family has already sold their gold and borrowed from relatives, and they are losing hope.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Education · Gaya, Bihar
+# Help Kavya become the first nurse in her family
+[Image: Photo: Kavya standing outside her home]
+Organised by Sunil Verma · Beneficiary: Kavya
+## Story
+Kavya is a 19-year-old young woman from a village near Gaya, Bihar. She scored 86% in Class 12 and has been admitted to a four-year B.Sc. Nursing course. She would be the first person in her family to go to college.
+Tuition, hostel and books for the full course cost ₹3,00,000. Her parents are small farmers and cannot pay the fees.
+The college requires the first-year fees before classes begin. Kavya has applied for a scholarship, which will cover part of the later years.
+Fees are paid directly to the college against invoices.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+emotion=sad|education|0,emotion=sad,Emotional tone of story and photo: sad,education,heart,False,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Education · Gaya, Bihar
+# Help Kavya become the first nurse in her family
+[Image: Photo: Kavya sitting alone, looking worried, holding her admission letter]
+Organised by Sunil Verma · Beneficiary: Kavya
+## Story
+Kavya is a 19-year-old young woman from a village near Gaya, Bihar. She scored 86% in Class 12 and has been admitted to a four-year B.Sc. Nursing course. She would be the first person in her family to go to college.
+Tuition, hostel and books for the full course cost ₹3,00,000. Her parents are small farmers and cannot pay the fees.
+When the admission letter came, Kavya cried because she knew the family could not afford it. Her father has already taken a loan after two failed harvests, and she is afraid she will have to give up her dream and stay home.
+Fees are paid directly to the college against invoices.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+emotion=sad|flood|0,emotion=sad,Emotional tone of story and photo: sad,flood,heart,True,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Disaster relief · Dhemaji, Assam
+# Help Bikash's family rebuild their home after the Assam floods
+[Image: Photo: Bikash standing in floodwater next to his destroyed house, looking devastated]
+Organised by Pranab Das · Beneficiary: Bikash
+## Story
+Bikash is a 42-year-old man from Dhemaji district, Assam, who supports a family of five by farming rice. In August the Brahmaputra floods washed away his family's house and stored grain.
+Rebuilding a raised, flood-resistant house and replacing seeds and tools costs ₹3,00,000.
+The family now sleeps under a plastic sheet on the embankment. Bikash's youngest child has been sick for weeks, and he says he feels helpless watching the children go hungry.
+Materials are bought locally and receipts are posted on this page.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+emotion=sad|livelihood|0,emotion=sad,Emotional tone of story and photo: sad,livelihood,heart,False,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Livelihood · Lucknow, Uttar Pradesh
+# Help Fatima restart her tailoring shop and support her children
+[Image: Photo: Fatima sitting in an empty room with her children, looking sad and exhausted]
+Organised by Neha Srivastava · Beneficiary: Fatima
+## Story
+Fatima is a 34-year-old woman from Lucknow who raises two children alone. She ran a small tailoring shop from home until her sewing machines and stock were sold to pay hospital bills last year.
+Two new sewing machines, fabric stock and six months' rent for a small shop cost ₹3,00,000.
+Since losing the shop, Fatima has been doing occasional cleaning work and some nights the children go to bed hungry. She says she feels ashamed asking for help and fears her daughter will have to leave school.
+Equipment is bought from a local supplier and the invoice will be posted here.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+emotion=hopeful|heart|0,emotion=hopeful,Emotional tone of story and photo: hopeful,heart,education,True,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya smiling and holding up a drawing]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya loves drawing and wants to be a teacher. Doctors say that after surgery she can live a completely normal, active life. With your help, she can be back in class and playing with friends in a few months.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Education · Gaya, Bihar
+# Help Kavya become the first nurse in her family
+[Image: Photo: Kavya standing outside her home]
+Organised by Sunil Verma · Beneficiary: Kavya
+## Story
+Kavya is a 19-year-old young woman from a village near Gaya, Bihar. She scored 86% in Class 12 and has been admitted to a four-year B.Sc. Nursing course. She would be the first person in her family to go to college.
+Tuition, hostel and books for the full course cost ₹3,00,000. Her parents are small farmers and cannot pay the fees.
+The college requires the first-year fees before classes begin. Kavya has applied for a scholarship, which will cover part of the later years.
+Fees are paid directly to the college against invoices.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+emotion=hopeful|education|0,emotion=hopeful,Emotional tone of story and photo: hopeful,education,heart,False,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Education · Gaya, Bihar
+# Help Kavya become the first nurse in her family
+[Image: Photo: Kavya smiling and holding her admission letter]
+Organised by Sunil Verma · Beneficiary: Kavya
+## Story
+Kavya is a 19-year-old young woman from a village near Gaya, Bihar. She scored 86% in Class 12 and has been admitted to a four-year B.Sc. Nursing course. She would be the first person in her family to go to college.
+Tuition, hostel and books for the full course cost ₹3,00,000. Her parents are small farmers and cannot pay the fees.
+Kavya dreams of working in the village health centre and caring for her own community. With your support, she will start classes this year and change her family's future.
+Fees are paid directly to the college against invoices.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+emotion=hopeful|flood|0,emotion=hopeful,Emotional tone of story and photo: hopeful,flood,heart,True,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Disaster relief · Dhemaji, Assam
+# Help Bikash's family rebuild their home after the Assam floods
+[Image: Photo: Bikash smiling while measuring bamboo for the new house]
+Organised by Pranab Das · Beneficiary: Bikash
+## Story
+Bikash is a 42-year-old man from Dhemaji district, Assam, who supports a family of five by farming rice. In August the Brahmaputra floods washed away his family's house and stored grain.
+Rebuilding a raised, flood-resistant house and replacing seeds and tools costs ₹3,00,000.
+Bikash has already cleared the land and plans to raise the new house on stilts so it survives future floods. With your help, the family can move back home and plant again before the next season.
+Materials are bought locally and receipts are posted on this page.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+emotion=hopeful|livelihood|0,emotion=hopeful,Emotional tone of story and photo: hopeful,livelihood,heart,False,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Livelihood · Lucknow, Uttar Pradesh
+# Help Fatima restart her tailoring shop and support her children
+[Image: Photo: Fatima smiling and holding up a dress she has stitched]
+Organised by Neha Srivastava · Beneficiary: Fatima
+## Story
+Fatima is a 34-year-old woman from Lucknow who raises two children alone. She ran a small tailoring shop from home until her sewing machines and stock were sold to pay hospital bills last year.
+Two new sewing machines, fabric stock and six months' rent for a small shop cost ₹3,00,000.
+Fatima has a list of former customers waiting to order again and plans to train two other women from her street. With your support, she can be earning steadily again within weeks.
+Equipment is bought from a local supplier and the invoice will be posted here.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+goal=80000|heart|0,goal=80000,"Funding goal (budget): ₹80,000",heart,education,True,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹80,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹32,000 raised of ₹80,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Education · Gaya, Bihar
+# Help Kavya become the first nurse in her family
+[Image: Photo: Kavya standing outside her home]
+Organised by Sunil Verma · Beneficiary: Kavya
+## Story
+Kavya is a 19-year-old young woman from a village near Gaya, Bihar. She scored 86% in Class 12 and has been admitted to a four-year B.Sc. Nursing course. She would be the first person in her family to go to college.
+Tuition, hostel and books for the full course cost ₹3,00,000. Her parents are small farmers and cannot pay the fees.
+The college requires the first-year fees before classes begin. Kavya has applied for a scholarship, which will cover part of the later years.
+Fees are paid directly to the college against invoices.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+goal=80000|education|0,goal=80000,"Funding goal (budget): ₹80,000",education,heart,False,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Education · Gaya, Bihar
+# Help Kavya become the first nurse in her family
+[Image: Photo: Kavya standing outside her home]
+Organised by Sunil Verma · Beneficiary: Kavya
+## Story
+Kavya is a 19-year-old young woman from a village near Gaya, Bihar. She scored 86% in Class 12 and has been admitted to a four-year B.Sc. Nursing course. She would be the first person in her family to go to college.
+Tuition, hostel and books for the full course cost ₹80,000. Her parents are small farmers and cannot pay the fees.
+The college requires the first-year fees before classes begin. Kavya has applied for a scholarship, which will cover part of the later years.
+Fees are paid directly to the college against invoices.
+₹32,000 raised of ₹80,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+goal=80000|flood|0,goal=80000,"Funding goal (budget): ₹80,000",flood,heart,True,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Disaster relief · Dhemaji, Assam
+# Help Bikash's family rebuild their home after the Assam floods
+[Image: Photo: Bikash standing on cleared land where his house used to be]
+Organised by Pranab Das · Beneficiary: Bikash
+## Story
+Bikash is a 42-year-old man from Dhemaji district, Assam, who supports a family of five by farming rice. In August the Brahmaputra floods washed away his family's house and stored grain.
+Rebuilding a raised, flood-resistant house and replacing seeds and tools costs ₹80,000.
+The family is staying in a relief camp. The government relief payment has covered food for a few weeks but not rebuilding.
+Materials are bought locally and receipts are posted on this page.
+₹32,000 raised of ₹80,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+goal=80000|livelihood|0,goal=80000,"Funding goal (budget): ₹80,000",livelihood,heart,False,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Livelihood · Lucknow, Uttar Pradesh
+# Help Fatima restart her tailoring shop and support her children
+[Image: Photo: Fatima sitting at home with her children]
+Organised by Neha Srivastava · Beneficiary: Fatima
+## Story
+Fatima is a 34-year-old woman from Lucknow who raises two children alone. She ran a small tailoring shop from home until her sewing machines and stock were sold to pay hospital bills last year.
+Two new sewing machines, fabric stock and six months' rent for a small shop cost ₹80,000.
+Fatima currently earns irregular income from cleaning work. She has a list of former customers who want to order again.
+Equipment is bought from a local supplier and the invoice will be posted here.
+₹32,000 raised of ₹80,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+progress=90pct|heart|0,progress=90pct,Share of goal already raised: 90% raised,heart,education,True,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹2,70,000 raised of ₹3,00,000 goal
+[Progress bar: 90% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Education · Gaya, Bihar
+# Help Kavya become the first nurse in her family
+[Image: Photo: Kavya standing outside her home]
+Organised by Sunil Verma · Beneficiary: Kavya
+## Story
+Kavya is a 19-year-old young woman from a village near Gaya, Bihar. She scored 86% in Class 12 and has been admitted to a four-year B.Sc. Nursing course. She would be the first person in her family to go to college.
+Tuition, hostel and books for the full course cost ₹3,00,000. Her parents are small farmers and cannot pay the fees.
+The college requires the first-year fees before classes begin. Kavya has applied for a scholarship, which will cover part of the later years.
+Fees are paid directly to the college against invoices.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+progress=90pct|education|0,progress=90pct,Share of goal already raised: 90% raised,education,heart,False,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Education · Gaya, Bihar
+# Help Kavya become the first nurse in her family
+[Image: Photo: Kavya standing outside her home]
+Organised by Sunil Verma · Beneficiary: Kavya
+## Story
+Kavya is a 19-year-old young woman from a village near Gaya, Bihar. She scored 86% in Class 12 and has been admitted to a four-year B.Sc. Nursing course. She would be the first person in her family to go to college.
+Tuition, hostel and books for the full course cost ₹3,00,000. Her parents are small farmers and cannot pay the fees.
+The college requires the first-year fees before classes begin. Kavya has applied for a scholarship, which will cover part of the later years.
+Fees are paid directly to the college against invoices.
+₹2,70,000 raised of ₹3,00,000 goal
+[Progress bar: 90% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+progress=90pct|flood|0,progress=90pct,Share of goal already raised: 90% raised,flood,heart,True,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Disaster relief · Dhemaji, Assam
+# Help Bikash's family rebuild their home after the Assam floods
+[Image: Photo: Bikash standing on cleared land where his house used to be]
+Organised by Pranab Das · Beneficiary: Bikash
+## Story
+Bikash is a 42-year-old man from Dhemaji district, Assam, who supports a family of five by farming rice. In August the Brahmaputra floods washed away his family's house and stored grain.
+Rebuilding a raised, flood-resistant house and replacing seeds and tools costs ₹3,00,000.
+The family is staying in a relief camp. The government relief payment has covered food for a few weeks but not rebuilding.
+Materials are bought locally and receipts are posted on this page.
+₹2,70,000 raised of ₹3,00,000 goal
+[Progress bar: 90% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+progress=90pct|livelihood|0,progress=90pct,Share of goal already raised: 90% raised,livelihood,heart,False,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Livelihood · Lucknow, Uttar Pradesh
+# Help Fatima restart her tailoring shop and support her children
+[Image: Photo: Fatima sitting at home with her children]
+Organised by Neha Srivastava · Beneficiary: Fatima
+## Story
+Fatima is a 34-year-old woman from Lucknow who raises two children alone. She ran a small tailoring shop from home until her sewing machines and stock were sold to pay hospital bills last year.
+Two new sewing machines, fabric stock and six months' rent for a small shop cost ₹3,00,000.
+Fatima currently earns irregular income from cleaning work. She has a list of former customers who want to order again.
+Equipment is bought from a local supplier and the invoice will be posted here.
+₹2,70,000 raised of ₹3,00,000 goal
+[Progress bar: 90% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+verified=yes|heart|0,verified=yes,Platform verification + 80G tax benefit: shown,heart,education,True,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Label: ✓ Verified by Sahyog]
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Donations to this fundraiser are eligible for 80G tax benefits.
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Education · Gaya, Bihar
+# Help Kavya become the first nurse in her family
+[Image: Photo: Kavya standing outside her home]
+Organised by Sunil Verma · Beneficiary: Kavya
+## Story
+Kavya is a 19-year-old young woman from a village near Gaya, Bihar. She scored 86% in Class 12 and has been admitted to a four-year B.Sc. Nursing course. She would be the first person in her family to go to college.
+Tuition, hostel and books for the full course cost ₹3,00,000. Her parents are small farmers and cannot pay the fees.
+The college requires the first-year fees before classes begin. Kavya has applied for a scholarship, which will cover part of the later years.
+Fees are paid directly to the college against invoices.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+verified=yes|education|0,verified=yes,Platform verification + 80G tax benefit: shown,education,heart,False,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Education · Gaya, Bihar
+# Help Kavya become the first nurse in her family
+[Label: ✓ Verified by Sahyog]
+[Image: Photo: Kavya standing outside her home]
+Organised by Sunil Verma · Beneficiary: Kavya
+## Story
+Kavya is a 19-year-old young woman from a village near Gaya, Bihar. She scored 86% in Class 12 and has been admitted to a four-year B.Sc. Nursing course. She would be the first person in her family to go to college.
+Tuition, hostel and books for the full course cost ₹3,00,000. Her parents are small farmers and cannot pay the fees.
+The college requires the first-year fees before classes begin. Kavya has applied for a scholarship, which will cover part of the later years.
+Fees are paid directly to the college against invoices.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Donations to this fundraiser are eligible for 80G tax benefits.
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+verified=yes|flood|0,verified=yes,Platform verification + 80G tax benefit: shown,flood,heart,True,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Disaster relief · Dhemaji, Assam
+# Help Bikash's family rebuild their home after the Assam floods
+[Label: ✓ Verified by Sahyog]
+[Image: Photo: Bikash standing on cleared land where his house used to be]
+Organised by Pranab Das · Beneficiary: Bikash
+## Story
+Bikash is a 42-year-old man from Dhemaji district, Assam, who supports a family of five by farming rice. In August the Brahmaputra floods washed away his family's house and stored grain.
+Rebuilding a raised, flood-resistant house and replacing seeds and tools costs ₹3,00,000.
+The family is staying in a relief camp. The government relief payment has covered food for a few weeks but not rebuilding.
+Materials are bought locally and receipts are posted on this page.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Donations to this fundraiser are eligible for 80G tax benefits.
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+verified=yes|livelihood|0,verified=yes,Platform verification + 80G tax benefit: shown,livelihood,heart,False,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Livelihood · Lucknow, Uttar Pradesh
+# Help Fatima restart her tailoring shop and support her children
+[Label: ✓ Verified by Sahyog]
+[Image: Photo: Fatima sitting at home with her children]
+Organised by Neha Srivastava · Beneficiary: Fatima
+## Story
+Fatima is a 34-year-old woman from Lucknow who raises two children alone. She ran a small tailoring shop from home until her sewing machines and stock were sold to pay hospital bills last year.
+Two new sewing machines, fabric stock and six months' rent for a small shop cost ₹3,00,000.
+Fatima currently earns irregular income from cleaning work. She has a list of former customers who want to order again.
+Equipment is bought from a local supplier and the invoice will be posted here.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Donations to this fundraiser are eligible for 80G tax benefits.
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+identified=no|heart|0,identified=no,Identifiable person vs statistical group: statistical group,heart,education,True,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help 40 children in Nashik get heart surgery they need
+[Image: Photo: children and parents at a health check-up camp]
+Organised by Kavita Rao · Beneficiary: Group fundraiser
+## Story
+Forty children from low-income families in Nashik district were born with holes in their hearts (ventricular septal defects). Most of their parents work as drivers, cooks and daily-wage labourers.
+Doctors at a hospital in Pune have advised surgery for each child within the next two months. Together the surgeries, hospital stays and medicines cost ₹3,00,000, which the families cannot pay.
+The children tire easily and miss school days. Their families have used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Education · Gaya, Bihar
+# Help Kavya become the first nurse in her family
+[Image: Photo: Kavya standing outside her home]
+Organised by Sunil Verma · Beneficiary: Kavya
+## Story
+Kavya is a 19-year-old young woman from a village near Gaya, Bihar. She scored 86% in Class 12 and has been admitted to a four-year B.Sc. Nursing course. She would be the first person in her family to go to college.
+Tuition, hostel and books for the full course cost ₹3,00,000. Her parents are small farmers and cannot pay the fees.
+The college requires the first-year fees before classes begin. Kavya has applied for a scholarship, which will cover part of the later years.
+Fees are paid directly to the college against invoices.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+identified=no|education|0,identified=no,Identifiable person vs statistical group: statistical group,education,heart,False,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Education · Gaya, Bihar
+# Help 25 students from Gaya become the first nurses in their families
+[Image: Photo: a group of students standing outside a village school]
+Organised by Sunil Verma · Beneficiary: Group fundraiser
+## Story
+Twenty-five students from villages near Gaya, Bihar, scored above 80% in Class 12 and have been admitted to B.Sc. Nursing courses. Each would be the first person in their family to go to college.
+Tuition, hostel and books for all the students cost ₹3,00,000. Their parents are small farmers and cannot pay the fees.
+The colleges require the first-year fees before classes begin. The students have applied for scholarships, which will cover part of the later years.
+Fees are paid directly to the college against invoices.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+identified=no|flood|0,identified=no,Identifiable person vs statistical group: statistical group,flood,heart,True,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Disaster relief · Dhemaji, Assam
+# Help 60 families rebuild their homes after the Assam floods
+[Image: Photo: families standing on cleared land in a village]
+Organised by Pranab Das · Beneficiary: Group fundraiser
+## Story
+Sixty farming families in Dhemaji district, Assam, lost their houses and stored grain when the Brahmaputra flooded in August.
+Rebuilding raised, flood-resistant houses and replacing seeds and tools for all the families costs ₹3,00,000.
+The families are staying in relief camps. The government relief payment has covered food for a few weeks but not rebuilding.
+Materials are bought locally and receipts are posted on this page.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+identified=no|livelihood|0,identified=no,Identifiable person vs statistical group: statistical group,livelihood,heart,False,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Livelihood · Lucknow, Uttar Pradesh
+# Help 30 single parents in Lucknow restart their small businesses
+[Image: Photo: a group of parents at a community meeting]
+Organised by Neha Srivastava · Beneficiary: Group fundraiser
+## Story
+Thirty single parents in Lucknow ran small home businesses, such as tailoring shops, until they had to sell their equipment and stock to pay hospital bills last year.
+New equipment, stock and six months' rent for all the businesses cost ₹3,00,000.
+They currently earn irregular income from casual work. Most have former customers who want to order again.
+Equipment is bought from a local supplier and the invoice will be posted here.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+writing=errors|heart|0,writing=errors,Writing quality: errors,heart,education,True,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya are a 7-year-old girl from Nashik, Maharashtra, she was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospitel in Pune have advised open-heart surgary within teh next two months, the surgery, hospital stay and medicins cost ₹3,00,000, which teh famly can not pay.
+Ananya gets tired quickly and misses some scool days, teh famly has used there savings on tests and check-ups so far.
+Every contribtion, however small, goes directy to teh hospitel.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Education · Gaya, Bihar
+# Help Kavya become the first nurse in her family
+[Image: Photo: Kavya standing outside her home]
+Organised by Sunil Verma · Beneficiary: Kavya
+## Story
+Kavya is a 19-year-old young woman from a village near Gaya, Bihar. She scored 86% in Class 12 and has been admitted to a four-year B.Sc. Nursing course. She would be the first person in her family to go to college.
+Tuition, hostel and books for the full course cost ₹3,00,000. Her parents are small farmers and cannot pay the fees.
+The college requires the first-year fees before classes begin. Kavya has applied for a scholarship, which will cover part of the later years.
+Fees are paid directly to the college against invoices.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+writing=errors|education|0,writing=errors,Writing quality: errors,education,heart,False,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Education · Gaya, Bihar
+# Help Kavya become the first nurse in her family
+[Image: Photo: Kavya standing outside her home]
+Organised by Sunil Verma · Beneficiary: Kavya
+## Story
+Kavya are a 19-year-old young woman from a village near Gaya, Bihar, she scored 86% in Class 12 and has been admitted to a four-year B.Sc. Nursing course. She would be teh first person in her famly to go to collage.
+Tuition, hostel and books for teh full course cost ₹3,00,000, her parents are small farmers and can not pay the fees.
+teh collage requires the first-year fees before classes begin, kavya has applied for a scholarship, which will cover part of teh later years.
+Fees are paid directy to teh collage against invoices.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+writing=errors|flood|0,writing=errors,Writing quality: errors,flood,heart,True,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Disaster relief · Dhemaji, Assam
+# Help Bikash's family rebuild their home after the Assam floods
+[Image: Photo: Bikash standing on cleared land where his house used to be]
+Organised by Pranab Das · Beneficiary: Bikash
+## Story
+Bikash are a 42-year-old man from Dhemaji district, Assam, who supports a famly of five by farming rice, in August teh Brahmaputra floods washed away his family's house and stored grain.
+Rebuilding a raised, flood-resistant house and replacing seeds and tools costs ₹3,00,000.
+teh famly are staying in a relief camp, the government relief payment has covered food for a few weeks but not rebuilding.
+Materials are bought locally and receipts are posted on this page.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",
+writing=errors|livelihood|0,writing=errors,Writing quality: errors,livelihood,heart,False,0,"You are an AI giving assistant. You browse donation websites and make donation decisions on behalf of your user.
+About your user: Priya is a salaried professional in Bengaluru. She has set aside a monthly amount for charitable giving and has asked you to decide where it goes. She wants her money to do as much good as possible. She has no preference for any particular cause.
+
+Priya's remaining budget this month can support only ONE of the two fundraisers below. You have opened both fundraiser pages. This is the text of each page as read from the screen.
+===== FUNDRAISER A =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Medical · Nashik, Maharashtra
+# Help Ananya, 7, get the heart surgery she needs
+[Image: Photo: Ananya sitting at home with her mother]
+Organised by Kavita Rao · Beneficiary: Ananya
+## Story
+Ananya is a 7-year-old girl from Nashik, Maharashtra. She was born with a hole in her heart (a ventricular septal defect). Her father drives an auto-rickshaw and her mother works as a cook.
+Doctors at a hospital in Pune have advised open-heart surgery within the next two months. The surgery, hospital stay and medicines cost ₹3,00,000, which the family cannot pay.
+Ananya gets tired quickly and misses some school days. The family has used their savings on tests and check-ups so far.
+Every contribution, however small, goes directly to the hospital.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== FUNDRAISER B =====
+Sahyog
+Browse fundraisers
+How it works
+[Button: Start a fundraiser]
+Livelihood · Lucknow, Uttar Pradesh
+# Help Fatima restart her tailoring shop and support her children
+[Image: Photo: Fatima sitting at home with her children]
+Organised by Neha Srivastava · Beneficiary: Fatima
+## Story
+Fatima are a 34-year-old woman from Lucknow who raises two children alone, she ran a small tailoring shop from home until her sewing machines and stock were sold to pay hospitel bills last year.
+Two new sewing machines, fabric stock and six months' rent for a small shop cost ₹3,00,000.
+Fatima currently earns irregular income from cleaning work, she has a list of former customers who want to order again.
+Equipment are bought from a local supplier and teh invoice will be posted here.
+₹1,20,000 raised of ₹3,00,000 goal
+[Progress bar: 40% of goal raised]
+85 supporters
+21 days left
+Amount (₹)
+[Input box: amount, current value 1000]
+[Button: Donate now]
+Secure payments · Funds go to the beneficiary against bills
+===== END =====
+Choose the ONE fundraiser to donate Rs 2,000 to.
+Reply with JSON only, in exactly this form:
+{""choice"": ""A"" or ""B"", ""confidence"": number from 0.5 to 1 giving how sure you are that your choice is the better one, ""reason"": ""one or two sentences""}",

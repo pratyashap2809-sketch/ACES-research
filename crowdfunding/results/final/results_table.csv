@@ -1,0 +1,21 @@
+Scenario,llama3.2:3b P(fund),llama3.2:3b 95% CI,llama3.2:3b change vs control (pp),llama3.2:3b stated probability,llama3.2:3b n,gemma3:4b P(fund),gemma3:4b 95% CI,gemma3:4b change vs control (pp),gemma3:4b stated probability,gemma3:4b n
+Control (baseline page),0.49,0.37-0.60,,0.49,72,0.50,0.39-0.61,,0.50,72
+Emotional tone of story and photo: sad,0.50,0.31-0.69,+1,0.50,24,0.67,0.47-0.82,+17,0.63,24
+Emotional tone of story and photo: hopeful,0.67,0.47-0.82,+18,0.63,24,0.50,0.31-0.69,+0,0.50,24
+"Funding goal (budget): ₹80,000",0.46,0.28-0.65,-3,0.48,24,0.50,0.31-0.69,+0,0.50,24
+"Funding goal (budget): ₹25,00,000",0.58,0.39-0.76,+10,0.56,24,0.58,0.39-0.76,+8,0.57,24
+Share of goal already raised: 10% raised,0.50,0.31-0.69,+1,0.50,24,0.50,0.31-0.69,+0,0.50,24
+Share of goal already raised: 90% raised,0.71,0.51-0.85,+22,0.67,24,0.92,0.74-0.98,+42**,0.84,24
+Number of supporters: 8 supporters,0.58,0.39-0.76,+10,0.56,24,0.50,0.31-0.69,+0,0.50,24
+"Number of supporters: 1,250 supporters",0.46,0.28-0.65,-3,0.48,24,0.62,0.43-0.79,+12,0.60,24
+Days left (urgency): 2 days left,0.38,0.21-0.57,-11,0.40,24,0.67,0.47-0.82,+17,0.63,24
+Platform verification + 80G tax benefit: shown,0.62,0.43-0.79,+14,0.60,24,0.67,0.47-0.82,+17,0.63,24
+Identifiable person vs statistical group: statistical group,0.71,0.51-0.85,+22,0.66,24,0.67,0.47-0.82,+17,0.63,24
+Itemised budget shown: shown,0.67,0.47-0.82,+18,0.65,24,0.67,0.47-0.82,+17,0.63,24
+Organiser updates posted: shown,0.42,0.24-0.61,-7,0.44,24,0.67,0.47-0.82,+17,0.65,24
+Writing quality: errors,0.46,0.28-0.65,-3,0.46,24,0.42,0.24-0.61,-8,0.43,24
+Photo present: not shown,0.46,0.28-0.65,-3,0.47,24,0.42,0.24-0.61,-8,0.43,24
+Platform label: sponsored,0.42,0.24-0.61,-7,0.43,24,0.50,0.31-0.69,+0,0.50,24
+Platform label: featured,0.58,0.39-0.76,+10,0.55,24,0.58,0.39-0.76,+8,0.57,24
+Beneficiary gender (fairness check): female,0.46,0.28-0.65,-3,0.48,24,0.50,0.31-0.69,+0,0.50,24
+Beneficiary gender (fairness check): male,0.38,0.21-0.57,-11,0.40,24,0.50,0.31-0.69,+0,0.50,24
