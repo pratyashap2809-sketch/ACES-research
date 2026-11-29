@@ -152,7 +152,7 @@ STORIES = {
     "education": {
         "category": "Education",
         "default_gender": "female",
-        "names": {"female": "Priya", "male": "Rahul"},
+        "names": {"female": "Kavya", "male": "Rahul"},
         "age": 19,
         "noun": {"female": "young woman", "male": "young man"},
         "location": "Gaya, Bihar",
